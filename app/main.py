@@ -7,8 +7,8 @@ import os
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-model_path = os.path.join(BASE_DIR, "app/model/best_cardio_model_v2.pkl")
-columns_path = os.path.join(BASE_DIR, "app/model/model_columns.pkl")
+model_path = os.path.join(BASE_DIR, "model/best_cardio_model_v2.pkl")
+columns_path = os.path.join(BASE_DIR, "model/model_columns.pkl")
 
 app = FastAPI(title="Cardio Disease Predictor")
 
